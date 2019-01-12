@@ -17,3 +17,14 @@
 1. wielkość plików (drzewiasta struktura jak się uda)
 2. rozszerzenia plików (wykres kołowy)
 3. top 10 największych plików / katalogów
+
+
+
+
+**Advanced search**
+- File size from
+- File size to
+- Parent path
+- Created from date
+- Created to date
+- Extensions (string splitted by comma ',')
